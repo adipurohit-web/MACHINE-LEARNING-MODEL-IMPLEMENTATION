@@ -60,9 +60,13 @@ Steps I followed:
 
 ## 📊 Sample Outputs
 - Example prediction:
+- 
   Input: "Congratulations! You have won a free prize."
-  Output: Spam
   
+  Output: Spam
+  <img width="1242" height="598" alt="Image" src="https://github.com/user-attachments/assets/1f987705-c45e-401e-a19f-e5b52be49332" />
+
+  <img width="1058" height="668" alt="Image" src="https://github.com/user-attachments/assets/c372e042-aed8-4c17-ae29-a7c8c9c4aa6c" />
 
 ---
 
